@@ -1,0 +1,8 @@
+{
+  "name": "xrp-settlement-bridge",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node --watch src/index.js", "start": "node src/index.js" },
+  "dependencies": { "express": "^4.19.2", "uuid": "^10.0.0" }
+}
